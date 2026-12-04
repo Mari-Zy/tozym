@@ -22,9 +22,19 @@
       margin: 0;
     }
 
-    body {
+     body {
       min-height: 100vh;
-    } 
+      background: url("./background.jpg") center / cover no-repeat fixed;
+    }
+    
+    body::before{
+      content: "";
+      position: fixed;
+      inset: 0;
+      background: url("./background.jpg") center / cover no-repeat fixed;
+      filter: brightness(0.5) blur(3px);
+      z-index: -1;
+    }  
 
     body {
         margin: 0;
@@ -50,24 +60,14 @@
     html {
         scroll-behavior: smooth;
     } 
+    
     .intro,
     #next-page {
         min-height: 100vh;
         min-height: 100svh;
     }
-   .intro {
-    position: relative;
-    isolation: isolate;
-    overflow: hidden;
-    background-color: #25211e;
-   }
-    .intro::before {
-    content: "";
-    position: absolute;
-    inset: -8px;
-    z-index: -1;
-    background: url("./background.JPG") center / cover no-repeat;
-    filter: brightness(0.5) blur(3px);
+    .intro {
+        position: relative;
     }
     
     #next-page {
